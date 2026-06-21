@@ -1,0 +1,118 @@
+# Configuration des recherches LeBonCoin
+
+defaults:
+  radius_km: 30
+  limit_per_page: 35
+  max_pages: 10
+  sort: NEWEST
+  ad_type: OFFER
+  # category: LOISIRS_VELOS
+  # category_name: Vélos
+  search_in_title_only: false
+  livraison: true
+  delay_seconds: 1.0
+  watch_interval_seconds: 300
+  # price: [500, 3000]
+  # ban_words:
+  #   [
+  #     "Taille XL",
+  #     "Taille XXL",
+  #     "TXL",
+  #     "T56",
+  #     "T 56",
+  #     "Taille 56",
+  #     "T57",
+  #     "T 57",
+  #     "Taille 57",
+  #     "T58",
+  #     "T 58",
+  #     "Taille 58",
+  #     "T60",
+  #     "T 60",
+  #     "Taille 60",
+  #     "T50",
+  #     "T 50",
+  #     "Taille 50",
+  #     "T48",
+  #     "T 48",
+  #     "Taille 48",
+  #   ]
+  # gold_words:
+  #   - "50/34"
+  #   - "52/36"
+
+locations:
+  bordeaux:
+    city: Bordeaux
+    lat: 44.837789
+    lng: -0.57918
+  lille:
+    city: Lille
+    lat: 50.62925
+    lng: 3.057256
+
+searches:
+  - name: shimano-105-r7100
+    text: Shimano 105 R7100
+    locations: [bordeaux, lille]
+
+# --- Ancienne config (commentée) ---
+#
+# cherche velo de route style polyvalent avec freins à disque, vitesse électronique,
+# roue carbone, Braquets 50/34, cadran pour quelqu'un d'1m75
+#
+# searches:
+#   - name: ultegra-di2
+#     text: Ultegra Di2
+#     locations: [bordeaux, lille]
+#   - name: dura-ace-di2
+#     text: Dura Ace Di2
+#     locations: [bordeaux, lille]
+#   - name: 105-di2
+#     text: 105 Di2
+#     locations: [bordeaux, lille]
+#   - name: di2-generique
+#     text: Di2
+#     locations: [bordeaux, lille]
+#   - name: sram-rival-axs
+#     text: Rival AXS
+#     locations: [bordeaux, lille]
+#   - name: sram-force-axs
+#     text: Force AXS
+#     locations: [bordeaux, lille]
+#   - name: sram-red-etap
+#     text: Red eTap
+#     locations: [bordeaux, lille]
+#   - name: axs-generique
+#     text: AXS
+#     locations: [bordeaux, lille]
+#   - name: ultegra-disc
+#     text: Ultegra disc
+#     locations: [bordeaux, lille]
+#   - name: ultegra-disque
+#     text: Ultegra disque
+#     locations: [bordeaux, lille]
+#   - name: 105-disc
+#     text: 105 disc
+#     locations: [bordeaux, lille]
+#   - name: 105-disque
+#     text: 105 disque
+#     locations: [bordeaux, lille]
+#   - name: sram-force-disc
+#     text: Force disc
+#     locations: [bordeaux, lille]
+#   - name: sram-force-disque
+#     text: Force disque
+#     locations: [bordeaux, lille]
+#   - name: sram-rival-disc
+#     text: Rival disc
+#     locations: [bordeaux, lille]
+#   - name: sram-rival-disque
+#     text: Rival disque
+#     locations: [bordeaux, lille]
+#   - name: etap-generique
+#     text: eTap
+#     locations: [bordeaux, lille]
+#   - name: campagnolo-eps
+#     text: EPS
+#     locations: [bordeaux, lille]
